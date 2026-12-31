@@ -16,7 +16,7 @@
   if (!/(^|\.)(max|hbomax)\.com$/.test(location.hostname)) return
   if (window.__maxMod) return
 
-  const VERSION = '1.0.3'
+  const VERSION = '1.0.4'
   const CHUNKS = 'webpackChunk_wbd_fuse_ctv_apps_max'
   const T0 = Date.now()
   const mod = { version: VERSION }
